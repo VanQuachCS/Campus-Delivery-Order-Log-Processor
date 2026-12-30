@@ -1,0 +1,8 @@
+Line: 8 | InvalidOrderDataException | Invalid Quantity: Must Be A Valid Integer. | ORD1003|Sam Patel|SNACK|two|2.50|DELIVERED
+Line: 10 | InvalidOrderStatusException | Invalid Order Status: READY | ORD1005|Noah Kim|DESSERT|2|5.50|READY
+Line: 12 | InvalidOrderDataException | Invalid Quantity: Must Be Greater Than 0. | ORD1007|Kai Morgan|MEAL|-1|10.00|DELIVERED
+Line: 16 | InvalidRecordFormatException | Invalid Record Format: Expected Exactly 6 Fields. | ORD1011|Sophia Wilson|SNACK|2|3.50
+Line: 19 | InvalidOrderDataException | Invalid Customer Name: Cannot Be Blank. | ORD1014||MEAL|2|10.50|DELIVERED
+Line: 20 | InvalidOrderDataException | Invalid Category: Must Be MEAL, DRINK, SNACK, Or DESSERT. | ORD1015|Mason Anderson|BREAKFAST|1|8.50|DELIVERED
+Line: 24 | InvalidOrderDataException | Invalid Unit Price: Must Be Greater Than Or Equal To 0.0. | ORD1019|Benjamin Harris|DRINK|1|-2.00|PENDING
+Line: 28 | InvalidRecordFormatException | Invalid Record Format: Expected Exactly 6 Fields. | ORD1023|Daniel Clark|MEAL|2|11.25|DELIVERED|EXTRA
